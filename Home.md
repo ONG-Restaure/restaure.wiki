@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="https://github.com/ONG-Restaure/restaure/blob/main/docs/images/logo.png?raw=true" width="200" alt="Restaure">
+</p>
 
 # Restaure — Plugin para QGIS
 
