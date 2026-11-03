@@ -4,7 +4,7 @@
 
 # Restaure — Plugin para QGIS
 
-Bem-vindo à wiki do **Restaure**, um conjunto de ferramentas para o QGIS que agiliza projetos de **georreferenciamento de imóveis rurais** e de **regularização ambiental** no Brasil, em conformidade com as normas técnicas do INCRA e com o Código Florestal (Lei nº 12.651/2012).
+Bem-vindo à wiki do plugin **Restaure**, um conjunto de ferramentas para o QGIS que agiliza projetos de **georreferenciamento de imóveis rurais** e de **regularização ambiental** no Brasil, em conformidade com as normas técnicas do INCRA e com o Código Florestal (Lei nº 12.651/2012).
 
 Os algoritmos ficam na Caixa de Ferramentas de Processamento do QGIS, no grupo **Restaure**. O plugin foi pensado para crescer: novas ferramentas serão adicionadas ao longo do tempo.
 
@@ -32,7 +32,7 @@ Novas ferramentas serão acrescentadas a esta tabela conforme forem publicadas.
 
 ## Aviso importante
 
-As ferramentas do Restaure são de **apoio técnico**. Elas não substituem a avaliação de profissional habilitado, a validação técnica dos dados de entrada nem a análise do órgão ambiental ou fundiário competente. Veja [[Legislação e avisos]].
+As ferramentas do plugin Restaure são de **apoio técnico**. Elas não substituem a avaliação de profissional habilitado, a validação técnica dos dados de entrada nem a análise do órgão ambiental ou fundiário competente. Veja [[Legislação e avisos]].
 
 ## Licença
 
