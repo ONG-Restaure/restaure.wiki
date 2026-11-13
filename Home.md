@@ -20,6 +20,7 @@ Os algoritmos ficam na Caixa de Ferramentas de Processamento do QGIS, no grupo *
 |---|---|---|
 | Gerador de Nascentes | Identifica possíveis nascentes a partir de redes de drenagem e aponta suspeitas de desconexão e possíveis fozes. | [[Gerador de Nascentes]] |
 | Gerador de APP | Delimita Áreas de Preservação Permanente (APP) e analisa classes ambientais por lote. | [[Gerador de APP]] |
+| ODS PRO | Gera as planilhas ODS do SIGEF a partir das camadas parcela, vértice e limite do GeoDataBase, lote a lote ou em lote (requer LibreOffice). | [[ODS PRO]] |
 
 Novas ferramentas serão acrescentadas a esta tabela conforme forem publicadas.
 
