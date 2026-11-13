@@ -23,7 +23,7 @@ Após elaborar a base contendo vértice(s), limite(s) e parcela(s), abra o ODS P
 2. As camadas parcela, limite e vértice são selecionadas automaticamente.
 3. Gere o lote com base nessas seleções.
 
-<img width="602" height="439" alt="Janela do ODS PRO" src="https://github.com/user-attachments/assets/d5f0eb55-b15c-47df-ae30-b7e50626fb5d" />
+<img width="602" height="439" alt="Janela do ODS PRO" src="https://github.com/user-attachments/assets/49b011b9-0b49-401d-953f-0cca05b0635b" />
 
 **Em Lote**: gera as ODS de todos os lotes do projeto de forma automática.
 
@@ -113,24 +113,6 @@ As camadas `hist_vertice`, `hist_limite` e `hist_parcela` são úteis para armaz
 ## Resultados
 
 Planilhas ODS do SIGEF, uma por lote, salvas na pasta de saída escolhida e nomeadas conforme a denominação do imóvel, no padrão SIGEF.
-
-## Desenvolvedores
-
-| Desenvolvedor | LinkedIn |
-|---|---|
-| **Maik Rodrigues** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maikrodriguess/) |
-| **Mychelle Novais** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mychelle-novais/) |
-
-## Colaboradores
-
-| Colaborador | LinkedIn |
-|---|---|
-| **Valdir Moura** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valdir-moura-181a7b14/) |
-| **Ranieli dos Anjos** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranieli-dos-anjos-de-souza-5a291b32) |
-| **Leandro França** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/geoleandrofranca/) |
-| **Carolina Potratz** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carolina-potratz-giraldello) |
-| **Fernanda Gessner** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernanda-guerra-086334449) |
-| **Márcio Guerra** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m%C3%A1rcio-guerra-69b8833b3) |
 
 ## Veja também
 
