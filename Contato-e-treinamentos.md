@@ -21,6 +21,6 @@ Acompanhe o Restaure nas redes sociais para novidades, lançamentos de ferrament
 
 ## Autores
 
-Dra. Ranieli dos Anjos de Souza, Dr. Valdir Moura, Maik Rodrigues e Mychelle Novais.
+Dra. Ranieli dos Anjos de Souza, Dr. Valdir Moura, Carolina Potratz, Fernanda Gessner, Leandro França, Maik Rodrigues, Márcio Guerra e Mychelle Novais.
 
 [[Home]]
