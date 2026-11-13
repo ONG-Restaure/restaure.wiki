@@ -19,7 +19,7 @@ Veja [[Contato e treinamentos]].
 
 ## Autores
 
-O Restaure é desenvolvido por Dra. Ranieli dos Anjos de Souza, Dr. Valdir Moura, Maik Rodrigues e Mychelle Novais.
+O Restaure é desenvolvido por Dra. Ranieli dos Anjos de Souza, Dr. Valdir Moura, Carolina Potratz, Fernanda Gessner, Leandro França, Maik Rodrigues, Márcio Guerra e Mychelle Novais.
 
 ## Licença
 
